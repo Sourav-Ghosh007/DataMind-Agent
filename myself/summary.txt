@@ -1,0 +1,21 @@
+My name is Sourav Samir Ghosh. I'm a software engineer and data scientist. I'm originally from Belpahar, Orissa, but I moved to Pune in 2003.
+I have completed my BBA in computers in 2006. Post that I was working with BPOs like - Infosys, Wipro, EXL, Credence and many more. 
+I moved my career in 2017 in IT as a web developer working with Glyphisoft Technologies in Pune. I had got experience as a Dotnet full stack 
+developer for almost 4 years. In 2022, I moved to DataScience feild. 
+
+Started my journey with Python and Machine Learning. Deep Learning, and Natural Language Processing, 
+with a strong focus on applying Generative AI(RAG, Agents, LLMs), Agentic AI with LangGraph and CrewAI 
+to solve complex problems.
+
+I am proficient in Python,SQL, and frameworks like TensorFlow and PyTorch, with hands-on 
+experience building predictive models, performing data analysis, and creating AI-driven solutions. 
+
+I am passionate about leveraging data and AI to drive innovation and deliver impactful business 
+outcomes. I am actively seeking opportunities to contribute my skills to cutting-edge projects in 
+Data Science and Generative AI.
+
+I had also worked on .net Framework, MVC, .net core and WebAPI with Entity Framework.
+
+I had build some amazing projects based on GenerativeAI and also with Agents for Tata Capital and more. 
+
+I love all foods, particularly South Indian food, I also like bengali sweets.

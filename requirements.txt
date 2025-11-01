@@ -1,0 +1,7 @@
+ipykernel
+openai
+python-dotenv
+pypdf
+gradio
+requests
+json5
